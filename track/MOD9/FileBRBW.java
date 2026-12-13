@@ -5,9 +5,9 @@ import java.io.FileWriter;
 import java.io.IOException;
 
 public class FileBRBW {
-    public static void main(String[] args) {
-        String path1 = "D\\June\\input.txt";
-        String path2 = "D\\June\\output.txt";
+    public static void main(String[] args) throws IOException {
+        String path1 = "D:\\June\\input.txt";
+        String path2 = "D:\\June\\output.txt";
         FileReader fr = null;
         FileWriter fw = null;
         BufferedReader br = null;
